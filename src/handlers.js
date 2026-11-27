@@ -183,9 +183,10 @@ export async function handleFileList(request, env, ctx) {
     `;
 
     const response = new Response(xmlResponse, {
+		status: 207,
         headers: {
             ...corsHeaders,
-            "Content-Type": "application/xml",
+            "Content-Type": "application/xml; charset=utf-8",
          //   "Cache-Control": "public, max-age=604800"
         },
     });
